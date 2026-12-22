@@ -4,6 +4,10 @@ All notable changes to `mindandhealth-publish` are documented here. This project
 
 ## [Unreleased]
 
+### Added
+
+- `SECURITY.md`: how to report a vulnerability privately.
+
 ## [1.3.1] — 2026-10-11
 
 ### Fixed
